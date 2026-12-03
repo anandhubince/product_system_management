@@ -55,7 +55,7 @@ ROOT_URLCONF = 'product_system_management.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [BASE_DIR / 'my_products/templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
