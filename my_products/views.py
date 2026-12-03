@@ -1,5 +1,3 @@
-
-# Create your views here.
 from django.shortcuts import render, redirect, get_object_or_404
 from .models import Product
 
@@ -14,4 +12,4 @@ def product_update(request, pk):
         product.save()
         return redirect('product_list')
         
-    return render(request, 'my_products/product_update.html', {'product': product})
+    return render(request, 'product_update.html', {'product': product})   
