@@ -1,6 +1,11 @@
 from django.shortcuts import render,redirect
 from.models import Product
 
+from my_products.models import Product
+
+def product_list(request):
+    products = Product.objects.all()
+    return render(request, 'product_list.html', {'products': products})
 def product_create(request):
     if request.metod=='POST':
         product_name=request.POST.get('Product_name')
